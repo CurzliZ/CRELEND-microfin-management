@@ -1,0 +1,3 @@
+# Requirements for Microfinance Management System
+# Tkinter and sqlite3 are built-in with Python
+# No additional packages needed
