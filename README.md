@@ -1,5 +1,8 @@
 # CRELEND Microfinance Management
 
+![Python](https://img.shields.io/badge/Python-3.14-blue)
+![GitHub Repo](https://img.shields.io/badge/GitHub-CRELEND-marine)
+
 A polished student-level microfinance DBMS application built with Python, Tkinter, and SQLite.
 
 ## GitHub Repository
@@ -35,9 +38,9 @@ A polished student-level microfinance DBMS application built with Python, Tkinte
 - Use the buttons in each tab to add, edit, delete selected, or delete all records.
 
 ## Screenshot
-![CRELEND Microfinance Management Screenshot](screenshot.png)
+![CRELEND Microfinance Management Screenshot](screenshot.svg)
 
-> Replace `screenshot.png` with an actual screenshot image file in the project root for a nicer GitHub display.
+> This repository includes a placeholder screenshot image. Replace `screenshot.svg` with a real application screenshot if desired.
 
 ## Database
 Uses SQLite database `microfinance.db` to store data.
